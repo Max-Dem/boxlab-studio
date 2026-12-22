@@ -13,6 +13,7 @@ import {
 import { usePathname, useRouter } from "next/navigation";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { getLenis } from "@/lib/lenis";
+import { normalizePath } from "@/lib/path";
 import { useScene } from "./SceneContext";
 
 interface TransitionContextValue {
@@ -73,7 +74,7 @@ export function TransitionProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!busyRef.current || !pendingHrefRef.current) return;
     const targetUrl = new URL(pendingHrefRef.current, window.location.origin);
-    if (targetUrl.pathname === pathname) {
+    if (normalizePath(targetUrl.pathname) === normalizePath(pathname)) {
       const timer = setTimeout(revealOverlay, 180);
       return () => clearTimeout(timer);
     }
@@ -83,7 +84,7 @@ export function TransitionProvider({ children }: { children: ReactNode }) {
     (href: string, nextLabel = "BoxLab") => {
       if (busyRef.current) return;
       const targetUrl = new URL(href, window.location.origin);
-      if (targetUrl.pathname === window.location.pathname && targetUrl.search === window.location.search) {
+      if (normalizePath(targetUrl.pathname) === normalizePath(pathname) && targetUrl.search === window.location.search) {
         if (targetUrl.hash) {
           const target = document.querySelector(targetUrl.hash);
           if (target) getLenis()?.scrollTo(target as HTMLElement, { offset: -80 });
@@ -129,7 +130,7 @@ export function TransitionProvider({ children }: { children: ReactNode }) {
           fallbackTimerRef.current = setTimeout(revealOverlay, 2400);
         }, "-=0.08");
     },
-    [router, revealOverlay, triggerPulse],
+    [pathname, router, revealOverlay, triggerPulse],
   );
 
   useEffect(() => {

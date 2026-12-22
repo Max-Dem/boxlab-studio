@@ -12,6 +12,7 @@ import {
   type ReactNode,
 } from "react";
 import { usePathname } from "next/navigation";
+import { normalizePath } from "@/lib/path";
 
 export type SceneMode = "hero" | "services" | "work" | "case" | "studio" | "lab";
 export type MaterialPreset = "chrome" | "glass" | "obsidian";
@@ -71,10 +72,11 @@ export function SceneProvider({ children }: { children: ReactNode }) {
   const [introComplete, setIntroComplete] = useState(false);
 
   useEffect(() => {
-    if (pathname === "/") setMode("hero");
-    else if (pathname === "/work") setMode("work");
-    else if (pathname.startsWith("/work/")) setMode("case");
-    else if (pathname === "/studio") setMode("studio");
+    const route = normalizePath(pathname);
+    if (route === "/") setMode("hero");
+    else if (route === "/work") setMode("work");
+    else if (route.startsWith("/work/")) setMode("case");
+    else if (route === "/studio") setMode("studio");
   }, [pathname]);
 
   const updateLab = useCallback((patch: Partial<LabParams>) => {

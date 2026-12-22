@@ -28,6 +28,12 @@ export const metadata: Metadata = {
   },
   description:
     "BoxLab — дизайн- и 3D-студия. Проектируем сайты, айдентику, процедурную 3D-графику и шейдеры на GLSL, которые работают в реальном браузере.",
+  icons: {
+    icon: {
+      url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`,
+      type: "image/svg+xml",
+    },
+  },
 };
 
 export const viewport: Viewport = {

@@ -6,6 +6,7 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { TransitionLink } from "@/components/ui/TransitionLink";
 import { Magnetic } from "@/components/ui/Magnetic";
 import { getLenis } from "@/lib/lenis";
+import { normalizePath } from "@/lib/path";
 
 const NAV_ITEMS = [
   { href: "/work", label: "Работы", exact: false },
@@ -14,6 +15,7 @@ const NAV_ITEMS = [
 
 export default function Header() {
   const pathname = usePathname();
+  const route = normalizePath(pathname);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuWasOpenRef = useRef(false);
   const [time, setTime] = useState("00:00:00");
@@ -84,7 +86,7 @@ export default function Header() {
 
           <nav aria-label="Основная навигация" className="hidden items-center gap-8 md:flex">
             {NAV_ITEMS.map((item) => {
-              const active = item.exact ? pathname === item.href : pathname.startsWith(item.href);
+              const active = item.exact ? route === item.href : route.startsWith(item.href);
               return (
                 <TransitionLink
                   key={item.href}
