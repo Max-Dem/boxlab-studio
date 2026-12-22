@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/boxlab-studio/_next/static/chunks/1baex8x51p_yx.js"
+3:"/boxlab-studio/_next/static/chunks/3q7j3w8npw2bf.js"
+4:"/boxlab-studio/_next/static/chunks/2d1n5go3nl2qo.js"
+5:I[27382,["$2","$3","$4"],"default"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+8:I[65866,["$2","$3","$4"],"TransitionLink"]
+f:I[97367,["$2","$3","$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2","$3","$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3","$4"],"$15"]
+17:I[27201,["$2","$3","$4"],"IconMark"]
+:HL["/boxlab-studio/_next/static/chunks/004c5yjdy9q4r.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"box-shell flex min-h-screen flex-col justify-center py-32","children":[["$","p",null,{"className":"text-sm font-medium text-[#CCFF00]","children":"Страница не найдена"}],["$","h1",null,{"className":"mt-6 font-display text-[clamp(4rem,16vw,13rem)] font-bold leading-none tracking-tight text-[#F2F3F0]","children":"404"}],["$","p",null,{"className":"mt-6 max-w-md text-lg leading-relaxed text-[#B7B9C2]","children":"Такого адреса на сайте нет. Проверьте ссылку или вернитесь на главную — оттуда можно открыть все проекты."}],["$","div",null,{"className":"mt-10 flex flex-wrap gap-4","children":[["$","$L8",null,{"href":"/","label":"На главную","className":"inline-flex min-h-12 items-center bg-[#CCFF00] px-6 text-sm font-semibold text-[#070709]","children":"На главную"}],["$","$L8",null,{"href":"/work","label":"Все работы","className":"inline-flex min-h-12 items-center border border-white/20 px-6 text-sm font-medium text-[#F2F3F0] hover:border-[#CCFF00]","children":"Смотреть работы"}]]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/boxlab-studio/_next/static/chunks/004c5yjdy9q4r.css","precedence":"next"}],["$","script","script-0",{"src":"/boxlab-studio/_next/static/chunks/1baex8x51p_yx.js","async":true}],["$","script","script-1",{"src":"/boxlab-studio/_next/static/chunks/3q7j3w8npw2bf.js","async":true}],["$","script","script-2",{"src":"/boxlab-studio/_next/static/chunks/2d1n5go3nl2qo.js","async":true}]],["$","html",null,{"lang":"ru","className":"L78yXa_variable jT37qW_variable _9PkgNq_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[400] focus:bg-[#CCFF00] focus:px-4 focus:py-3 focus:font-mono focus:text-xs focus:font-bold focus:text-[#070709]","children":"Перейти к содержанию"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"box-shell flex min-h-screen flex-col justify-center py-32","children":[["$","p",null,{"className":"text-sm font-medium text-[#CCFF00]","children":"Страница не найдена"}],["$","h1",null,{"className":"mt-6 font-display text-[clamp(4rem,16vw,13rem)] font-bold leading-none tracking-tight text-[#F2F3F0]","children":"404"}],["$","p",null,{"className":"mt-6 max-w-md text-lg leading-relaxed text-[#B7B9C2]","children":"Такого адреса на сайте нет. Проверьте ссылку или вернитесь на главную — оттуда можно открыть все проекты."}],["$","div",null,{"className":"mt-10 flex flex-wrap gap-4","children":[["$","$L8",null,{"href":"/","label":"На главную","className":"inline-flex min-h-12 items-center bg-[#CCFF00] px-6 text-sm font-semibold text-[#070709]","children":"На главную"}],["$","$L8",null,{"href":"/work","label":"Все работы","className":"inline-flex min-h-12 items-center border border-white/20 px-6 text-sm font-medium text-[#F2F3F0] hover:border-[#CCFF00]","children":"Смотреть работы"}]]}]]}],[]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070709"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BoxLab — студия 3D, дизайна и WebGL"}],["$","meta","1",{"name":"description","content":"BoxLab — дизайн- и 3D-студия. Проектируем сайты, айдентику, процедурную 3D-графику и шейдеры на GLSL, которые работают в реальном браузере."}],["$","link","2",{"rel":"icon","href":"/boxlab-studio/icon.svg","type":"image/svg+xml"}],["$","$L17","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"u":"$@19","b":"o2d_QlsDSWU9MxgSjFpCY"}
+11:null
+a:300
+19:true
+a:C
+c:"$undefined"
+9:"$undefined"
+18:"$undefined"
+12:"$undefined"

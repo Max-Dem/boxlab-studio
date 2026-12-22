@@ -1,0 +1,41 @@
+1:"$Sreact.fragment"
+2:"/boxlab-studio/_next/static/chunks/1baex8x51p_yx.js"
+3:"/boxlab-studio/_next/static/chunks/3q7j3w8npw2bf.js"
+4:"/boxlab-studio/_next/static/chunks/2d1n5go3nl2qo.js"
+5:I[27382,["$2","$3","$4"],"default"]
+6:I[39756,["$2","$3","$4"],"default"]
+7:I[37457,["$2","$3","$4"],"default"]
+8:I[65866,["$2","$3","$4"],"TransitionLink"]
+c:"/boxlab-studio/_next/static/chunks/0ycb7i52anlr5.js"
+d:"/boxlab-studio/_next/static/chunks/198swr004d5l1.js"
+e:I[46179,["$2","$3","$4","$c","$d"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3","$4"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[27201,["$2","$3","$4"],"IconMark"]
+:HL["/boxlab-studio/_next/static/chunks/004c5yjdy9q4r.css","style"]
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Le",null,{}],["$","div",null,{"className":"overflow-hidden border-y border-white/10 bg-[#0B0C0F]/80 py-4 backdrop-blur-md ","children":["$","div",null,{"className":"marquee-track flex w-max items-center gap-8 whitespace-nowrap pr-8","children":[["$","div","Креативная режиссура-0",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Креативная режиссура"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}],["$","div","Процедурный 3D-1",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Процедурный 3D"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}],["$","div","Шейдеры на GLSL-2",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Шейдеры на GLSL"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}],["$","div","Кинетическая типографика-3",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Кинетическая типографика"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}],["$","div","Системы движения-4",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Системы движения"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}],"$Lf","$L10","$L11","$L12","$L13"]}]}],"$L14","$L15"],["$L16","$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$a"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/boxlab-studio/_next/static/chunks/004c5yjdy9q4r.css","precedence":"next"}],["$","script","script-0",{"src":"/boxlab-studio/_next/static/chunks/1baex8x51p_yx.js","async":true}],["$","script","script-1",{"src":"/boxlab-studio/_next/static/chunks/3q7j3w8npw2bf.js","async":true}],["$","script","script-2",{"src":"/boxlab-studio/_next/static/chunks/2d1n5go3nl2qo.js","async":true}]],["$","html",null,{"lang":"ru","className":"L78yXa_variable jT37qW_variable _9PkgNq_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[400] focus:bg-[#CCFF00] focus:px-4 focus:py-3 focus:font-mono focus:text-xs focus:font-bold focus:text-[#070709]","children":"Перейти к содержанию"}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"box-shell flex min-h-screen flex-col justify-center py-32","children":[["$","p",null,{"className":"text-sm font-medium text-[#CCFF00]","children":"Страница не найдена"}],["$","h1",null,{"className":"mt-6 font-display text-[clamp(4rem,16vw,13rem)] font-bold leading-none tracking-tight text-[#F2F3F0]","children":"404"}],["$","p",null,{"className":"mt-6 max-w-md text-lg leading-relaxed text-[#B7B9C2]","children":"Такого адреса на сайте нет. Проверьте ссылку или вернитесь на главную — оттуда можно открыть все проекты."}],["$","div",null,{"className":"mt-10 flex flex-wrap gap-4","children":[["$","$L8",null,{"href":"/","label":"На главную","className":"inline-flex min-h-12 items-center bg-[#CCFF00] px-6 text-sm font-semibold text-[#070709]","children":"На главную"}],["$","$L8",null,{"href":"/work","label":"Все работы","className":"inline-flex min-h-12 items-center border border-white/20 px-6 text-sm font-medium text-[#F2F3F0] hover:border-[#CCFF00]","children":"Смотреть работы"}]]}]]}],[]]}]}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070709"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн, 3D и WebGL студия"}],["$","meta","1",{"name":"description","content":"BoxLab создаёт живые цифровые системы: креативная режиссура, процедурный WebGL, шейдеры на GLSL и кинетическая типографика."}],["$","link","2",{"rel":"icon","href":"/boxlab-studio/icon.svg","type":"image/svg+xml"}],["$","$L1f","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$a"}},"u":"$@21","b":"o2d_QlsDSWU9MxgSjFpCY"}
+22:I[55948,["$2","$3","$4","$c","$d"],"default"]
+23:I[92270,["$2","$3","$4","$c","$d"],"default"]
+24:I[97367,["$2","$3","$4"],"OutletBoundary"]
+f:["$","div","Креативная режиссура-5",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Креативная режиссура"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}]
+10:["$","div","Процедурный 3D-6",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Процедурный 3D"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}]
+11:["$","div","Шейдеры на GLSL-7",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Шейдеры на GLSL"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}]
+12:["$","div","Кинетическая типографика-8",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Кинетическая типографика"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}]
+13:["$","div","Системы движения-9",{"className":"flex items-center gap-8","children":[["$","span",null,{"className":"font-display-ru text-lg font-semibold tracking-tight text-[#ECEEEA] sm:text-2xl","children":"Системы движения"}],["$","span",null,{"className":"inline-block h-2 w-2 rotate-45","style":{"backgroundColor":"#CCFF00"},"aria-hidden":"true"}]]}]
+14:["$","$L22",null,{}]
+15:["$","$L23",null,{}]
+16:["$","script","script-0",{"src":"/boxlab-studio/_next/static/chunks/0ycb7i52anlr5.js","async":true}]
+17:["$","script","script-1",{"src":"/boxlab-studio/_next/static/chunks/198swr004d5l1.js","async":true}]
+18:["$","$L24",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+a:300
+25:null
+21:true
+a:C
+9:"$undefined"
+20:"$undefined"
+19:"$undefined"

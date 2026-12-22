@@ -1,0 +1,4 @@
+:HL["/boxlab-studio/_next/static/chunks/004c5yjdy9q4r.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"o2d_QlsDSWU9MxgSjFpCY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
