@@ -89,6 +89,7 @@ export default function ShaderArtwork({
     if (!state || !canvas || !mountedRef.current) return;
 
     hoverRef.current += (targetHoverRef.current - hoverRef.current) * 0.11;
+    if (targetHoverRef.current > 0) setCanvasActive(true);
     const time = performance.now() * 0.001;
     const { gl, program } = state;
 
@@ -109,6 +110,7 @@ export default function ShaderArtwork({
       rafRef.current = requestAnimationFrame(drawFrame);
     } else {
       rafRef.current = 0;
+      setCanvasActive(false);
     }
   }, []);
 
@@ -150,7 +152,7 @@ export default function ShaderArtwork({
     gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
     gl.bufferData(
       gl.ARRAY_BUFFER,
-      new Float32Array([0, 0, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0]),
+      new Float32Array([-1, -1, 0, 0, 1, -1, 1, 0, -1, 1, 0, 1, -1, 1, 0, 1, 1, -1, 1, 0, 1, 1, 1, 1]),
       gl.STATIC_DRAW,
     );
     const positionLoc = gl.getAttribLocation(program, "aPosition");
@@ -180,6 +182,9 @@ export default function ShaderArtwork({
 
     const clone = svg.cloneNode(true) as SVGSVGElement;
     clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    clone.setAttribute("width", "1200");
+    clone.setAttribute("height", "900");
+    clone.removeAttribute("class");
     const markup = new XMLSerializer().serializeToString(clone);
     const image = new Image();
     image.onload = () => {
@@ -189,12 +194,11 @@ export default function ShaderArtwork({
       gl.bindTexture(gl.TEXTURE_2D, texture);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
       textureReadyRef.current = true;
-      setCanvasActive(true);
       ensureLoop();
     };
     image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(markup)}`;
     return true;
-  }, [ensureLoop]);
+  }, [ensureLoop, variant]);
 
   useEffect(() => {
     mountedRef.current = true;
